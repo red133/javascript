@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bases de JS</title>
+</head>
+<body>
+    <script>
+        console.log ("hello world")
+        console.warn ("attention, cettte action peut avoir des conséquences imprévus")
+        console.error ("une erreure s'est produite dans le code")
+        console.info ("information: le serveur a été redémarré avec succés")
+        alert ("ceci est un test")
+        var name="Redouane"
+        var age=25
+        console.log (`mon nom est ${name} et j'ai ${age} ans`)
+        var username=prompt ("veuillez saisir votre nom")
+        alert ("Votre nom est" +username)
+        // conditions //
+        const time= new Date().getHours() 
+        console.log(time)
+        if(time<10) {
+            console.log ("Bonjour")
+        }
+
+        else if (time<18) {
+            console.log ("bonne journée")
+        }
+
+        else {
+          console.log ("bonne soirée")
+        }
+
+
+
+    </script>
+</body>
+</html>
